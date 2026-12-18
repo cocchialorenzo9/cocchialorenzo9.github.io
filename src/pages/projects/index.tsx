@@ -58,7 +58,7 @@ const PROJECTS: Project[] = [
       'A catalogue for collectors. Point the phone at an item and it recognises it, then adds it to your collection with completion tracking for every set. Used by a few friends.',
     status: 'live',
     img: '/img/site/project-cimeli.webp',
-    alt: 'Illustration of a stack of cards inside a camera viewfinder with a check mark',
+    alt: 'Illustration of a collector binder page with filled and empty card slots and a scan frame on the next one',
     href: 'https://github.com/cocchialorenzo9/cimeli',
     cta: 'View on GitHub',
   },
