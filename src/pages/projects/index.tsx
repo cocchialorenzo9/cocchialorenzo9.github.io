@@ -32,6 +32,37 @@ type Project = {
 
 const PROJECTS: Project[] = [
   {
+    name: 'Job Swipe',
+    emoji: '💘',
+    emojiLabel: 'Heart',
+    description:
+      'Job hunting like a dating app. An AI agent finds roles that fit, I swipe, and it learns from every like. Now available as a Claude plugin, so friends can run their own board.',
+    status: 'live',
+    img: '/img/site/project-job-swipe.webp',
+    alt: 'Illustration of swipeable job cards with a like and a pass button',
+    featured: true,
+    tags: ['Claude', 'AI agent', 'Claude plugin'],
+    actions: [
+      {
+        label: 'Get the plugin →',
+        href: 'https://claude.ai/customize/plugins/id/d6f8bb78-2e50-4716-80d6-7944e2bcc87f%40anthropic-plugin-directory?via=directory',
+      },
+      { label: 'Code', href: 'https://github.com/cocchialorenzo9/job-swipe' },
+    ],
+  },
+  {
+    name: 'Cimeli',
+    emoji: '🗂️',
+    emojiLabel: 'Card index',
+    description:
+      'A catalogue for collectors. Point the phone at an item and it recognises it, then adds it to your collection with completion tracking for every set. Used by a few friends.',
+    status: 'live',
+    img: '/img/site/project-cimeli.webp',
+    alt: 'Illustration of a stack of cards inside a camera viewfinder with a check mark',
+    href: 'https://github.com/cocchialorenzo9/cimeli',
+    cta: 'View on GitHub',
+  },
+  {
     name: 'Vibe Marathon',
     emoji: '🏃‍♂️',
     emojiLabel: 'Running',
@@ -40,13 +71,7 @@ const PROJECTS: Project[] = [
     status: 'live',
     img: '/img/site/project-vibe-marathon.webp',
     alt: 'Abstract dashboard with a heart-rate line and training bars',
-    featured: true,
-    tags: ['Python', 'Garmin data', 'React', 'GitHub Pages'],
-    actions: [
-      { label: 'Open app →', href: 'https://cocchialorenzo9.github.io/vibe-marathon/' },
-      { label: 'Munich 2026', href: 'https://cocchialorenzo9.github.io/vibe-marathon/#/munich-2026' },
-      { label: 'Code', href: 'https://github.com/cocchialorenzo9/vibe-marathon' },
-    ],
+    href: 'https://cocchialorenzo9.github.io/vibe-marathon/',
   },
   {
     name: 'Vibe Plant Watering',
@@ -69,18 +94,6 @@ const PROJECTS: Project[] = [
     alt: 'Illustration of a small house next to a checklist',
     href: '/home',
     passwordProtected: true,
-  },
-  {
-    name: 'Job Swipe',
-    emoji: '💘',
-    emojiLabel: 'Heart',
-    description:
-      'Job hunting like a dating app. An AI agent finds roles that fit, I swipe, and it learns from every like. Next step: sharing it with friends as a Claude plugin.',
-    status: 'live',
-    img: '/img/site/project-job-swipe.webp',
-    alt: 'Illustration of swipeable job cards with a like and a pass button',
-    href: 'https://github.com/cocchialorenzo9/job-swipe',
-    cta: 'View on GitHub',
   },
 ];
 
